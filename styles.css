@@ -573,6 +573,17 @@ h2 {
   text-decoration: none;
 }
 
+.footer-contact {
+  color: var(--muted);
+  font-size: 11px;
+  text-decoration: none;
+}
+
+.footer-contact:hover,
+.about-copy a:hover {
+  color: var(--ink);
+}
+
 .lightbox {
   position: fixed;
   width: min(1120px, calc(100% - 32px));
