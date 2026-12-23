@@ -27,6 +27,7 @@ const artworkPeriods = [
 
 const artworkEntries = [
   { file: "20261017_094709.jpg", metadata: { year: 1995, type: "Acrylique", title: "Bassin d\u0027Arcachon", theme: "Bretagne", dimensions: "80x53" } },
+  { file: "test.jpg", metadata: { year: 1980, type: "Aquarelle", title: "Eygalières, vue sur les Alpilles", theme: "Provence", dimensions: "65x28" } },
   { file: "1.png", metadata: { year: 1982, type: "Acrylique", title: "Coline de Sion en Hiver", theme: "Lorraine", dimensions: "63x40" } },
   { file: "20261017_094442.jpg", metadata: { type: "Gravure sur linoléum", title: "Epreuve d\u0027artiste", theme: "Cubisme", dimensions: "34x24" } },
   { file: "100_0783.jpg", metadata: { year: 1978, type: "Aquarelle", theme: "Bretagne" } },
